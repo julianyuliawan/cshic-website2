@@ -1,0 +1,501 @@
+import { useEffect, useState } from "react";
+import { createFileRoute } from "@tanstack/react-router";
+
+export const Route = createFileRoute("/")({ component: Home });
+
+const CONTACT = "julianyuliawan@gmail.com";
+
+function Mark({ dark = false }: { dark?: boolean }) {
+  return (
+    <svg className="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="1" y="1" width="38" height="38" rx="3" fill={dark ? "#22303d" : "#16202b"} />
+      <path d="M20 9 L31 17 V31 H9 V17 Z" stroke="#f7f2e9" strokeWidth="1.6" fill="none" />
+      <path d="M16 31 V22 H24 V31" stroke="#b1542d" strokeWidth="1.8" fill="none" />
+      <path d="M6 17 L20 7 L34 17" stroke="#b1542d" strokeWidth="1.8" fill="none" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function Home() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [sent, setSent] = useState(false);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    const els = Array.from(document.querySelectorAll(".reveal"));
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            io.unobserve(entry.target);
+          }
+        }
+      },
+      { threshold: 0.12 },
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
+
+  function closeMenu() {
+    setMenuOpen(false);
+  }
+
+  function sendMessage(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    const name = String(data.get("name") || "").trim();
+    const email = String(data.get("email") || "").trim();
+    const role = String(data.get("role") || "").trim();
+    const msg = String(data.get("msg") || "").trim();
+    if (!name || !email || !msg) {
+      setError("Please add your name, email, and a short message.");
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setError("That email doesn't look complete.");
+      return;
+    }
+    setError("");
+    const subject = encodeURIComponent(`CSHIC inquiry from ${name}`);
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nReaching out as: ${role || "—"}\n\n${msg}`,
+    );
+    window.location.href = `mailto:${CONTACT}?subject=${subject}&body=${body}`;
+    setSent(true);
+  }
+
+  return (
+    <>
+      <header>
+        <div className="wrap">
+          <nav>
+            <a href="#top" className="brand" aria-label="CSHIC home">
+              <Mark />
+              <span>
+                <b>CSHIC</b>
+              </span>
+            </a>
+            <div className={`navlinks${menuOpen ? " open" : ""}`} id="navlinks">
+              <a href="#mission" onClick={closeMenu}>Mission</a>
+              <a href="#approach" onClick={closeMenu}>Our Approach</a>
+              <a href="#impact" onClick={closeMenu}>Why It Matters</a>
+              <a href="#leadership" onClick={closeMenu}>Leadership</a>
+              <a href="#partner" onClick={closeMenu}>Partners</a>
+              <a href="#contact" className="nav-cta" onClick={closeMenu}>Get Involved</a>
+            </div>
+            <button
+              className={`burger${menuOpen ? " open" : ""}`}
+              id="burger"
+              aria-label={menuOpen ? "Close menu" : "Menu"}
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen((v) => !v)}
+            >
+              <span />
+              <span />
+              <span />
+            </button>
+          </nav>
+        </div>
+      </header>
+
+      <section className="hero" id="top">
+        <div className="hero-grid" />
+        <div className="wrap">
+          <div className="hero-copy">
+            <div className="eyebrow anim d1">Constitution State Housing Initiative · Connecticut</div>
+            <h1 className="anim d2">
+              Building pathways to <em>attainable homeownership</em> across Connecticut.
+            </h1>
+            <p className="lead anim d3">
+              CSHIC is a Connecticut nonprofit dedicated to developing, preserving, and stewarding homes
+              that working families can actually afford to own — strengthening communities one neighborhood
+              at a time.
+            </p>
+            <div className="hero-actions anim d4">
+              <a href="#contact" className="btn btn-primary">
+                Partner with us <span className="arrow">→</span>
+              </a>
+              <a href="#approach" className="btn btn-ghost">See our approach</a>
+            </div>
+          </div>
+          <div className="hero-art anim d5">
+            <div className="key-card">
+              <div className="kc-label">Our Mission</div>
+              <h3>Ownership, not just shelter.</h3>
+              <p>
+                We help low- and moderate-income households move from renting to owning — and from owning
+                to building lasting wealth.
+              </p>
+              <div className="kc-stat">
+                <div className="num">100+</div>
+                <div className="txt">priced-out buyers waiting for every attainably priced home built today.</div>
+              </div>
+            </div>
+            <div className="floater">
+              <span className="dot" />
+              <span>A Connecticut nonstock corporation organized for charitable purposes.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mission" id="mission">
+        <div className="wrap">
+          <div className="sec-head reveal">
+            <div className="eyebrow">What guides us</div>
+            <h2>Connecticut's housing crisis is solvable — with the right partners and principles.</h2>
+            <p>
+              CSHIC exists to expand attainable homeownership for low- and moderate-income households and to
+              strengthen the communities those homes anchor. Four principles shape every project we pursue.
+            </p>
+          </div>
+          <div className="values reveal">
+            <div className="value">
+              <div className="vnum">i.</div>
+              <h3>Listen first</h3>
+              <p>
+                We begin with a neighborhood and its stakeholders — residents, local officials, and lenders —
+                and build solutions that fit, not formulas imposed from outside.
+              </p>
+            </div>
+            <div className="value">
+              <div className="vnum">ii.</div>
+              <h3>Ownership-focused</h3>
+              <p>
+                Renting keeps families in place; ownership lets them build equity. We prioritize clear,
+                durable pathways to owning a home.
+              </p>
+            </div>
+            <div className="value">
+              <div className="vnum">iii.</div>
+              <h3>Built to last</h3>
+              <p>
+                Efficient, durable, neighborhood-compatible homes paired with affordability protections that
+                endure for decades, not just a sale cycle.
+              </p>
+            </div>
+            <div className="value">
+              <div className="vnum">iv.</div>
+              <h3>Partnership over conflict</h3>
+              <p>
+                We favor collaboration with towns and proven developers, using state policy tools thoughtfully
+                rather than as a first resort.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="approach">
+        <div className="wrap">
+          <div className="sec-head reveal">
+            <div className="eyebrow">How we work</div>
+            <h2>A practical, layered approach to getting homes built.</h2>
+            <p>
+              Affordable housing is hard because financing, site control, and municipal approvals all have to
+              line up at once. We bring those pieces together.
+            </p>
+          </div>
+          <div className="approach-grid">
+            <div className="app-card reveal">
+              <div className="ico">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5" />
+                </svg>
+              </div>
+              <h3>Smart use of state policy</h3>
+              <p>
+                We align projects with Connecticut's housing framework — the §8-30g affordable housing
+                appeals procedure and the 2025 Housing Growth Act (HB 8002 / Public Act 25-1) — to help
+                unlock viable sites and meet municipal housing goals.
+              </p>
+              <span className="tag">§8-30g · HB 8002</span>
+            </div>
+            <div className="app-card reveal">
+              <div className="ico">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2v20M5 7h9a3 3 0 0 1 0 6H7a3 3 0 0 0 0 6h11" />
+                </svg>
+              </div>
+              <h3>Responsible, layered financing</h3>
+              <p>
+                We combine the state and federal programs that make attainable homes possible — sources such
+                as LIHTC, DOH FLEX, HOME, and the Housing Tax Credit Contribution — so projects pencil out
+                without cutting corners on quality.
+              </p>
+              <span className="tag">LIHTC · FLEX · HOME · HTCC</span>
+            </div>
+            <div className="app-card reveal">
+              <div className="ico">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM3 21v-2a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v2" />
+                </svg>
+              </div>
+              <h3>Experienced development partners</h3>
+              <p>
+                We build alongside proven developers who specialize in attainably priced, transit-oriented
+                homes — pairing nonprofit mission with on-the-ground delivery capacity.
+              </p>
+              <span className="tag">Co-development model</span>
+            </div>
+            <div className="app-card reveal">
+              <div className="ico">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 11l3 3 8-8M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                </svg>
+              </div>
+              <h3>Buyers set up to succeed</h3>
+              <p>
+                Homes are paired with homebuyer readiness — education and savings pathways — so new owners
+                can secure sustainable mortgages and stay in their homes for the long term.
+              </p>
+              <span className="tag">Homeownership readiness</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="impact" id="impact">
+        <div className="wrap">
+          <div className="reveal">
+            <div className="eyebrow">Why it matters</div>
+            <h2>Across Connecticut, families who work here increasingly can't afford to own here.</h2>
+            <p className="sub">
+              Rising costs have priced a generation of households out of homeownership. Closing that gap takes
+              durable affordable supply — and the patient, mission-driven capital to build it.
+            </p>
+          </div>
+          <div className="stats reveal">
+            <div className="stat">
+              <div className="num">
+                100<em>+</em>
+              </div>
+              <div className="lab">priced-out buyers waiting for every attainably priced home that gets built.</div>
+            </div>
+            <div className="stat">
+              <div className="num">10,000s</div>
+              <div className="lab">of additional affordable units Connecticut is estimated to need.</div>
+            </div>
+            <div className="stat">
+              <div className="num">
+                40<em>yr</em>
+              </div>
+              <div className="lab">affordability horizon CSHIC targets, keeping homes attainable for the long run.</div>
+            </div>
+          </div>
+          <p className="src">
+            Buyer-demand figure adapted from the Joint Center for Housing Studies of Harvard University;
+            statewide shortage estimate per Connecticut housing-need assessments.{" "}
+            <a href="https://www.jchs.harvard.edu/" target="_blank" rel="noopener noreferrer">
+              jchs.harvard.edu
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <section id="leadership">
+        <div className="wrap">
+          <div className="sec-head reveal">
+            <div className="eyebrow">Who we are</div>
+            <h2>Leadership & advisors.</h2>
+            <p>
+              CSHIC brings together public-sector entrepreneurship, legislative experience, and land-use
+              expertise to move projects from vision to reality.
+            </p>
+          </div>
+          <div className="team-grid">
+            <article className="member reveal">
+              <div className="avatar">
+                <div className="initials">JY</div>
+              </div>
+              <div className="mbody">
+                <h3>Julian Yuliawan</h3>
+                <div className="role">Founder & CEO</div>
+                <p>
+                  A public-sector entrepreneur and affordable-housing advocate who founded CSHIC to advance
+                  attainable homeownership and community development across Connecticut.
+                </p>
+              </div>
+            </article>
+            <article className="member reveal">
+              <div className="avatar">
+                <div className="initials">JA</div>
+              </div>
+              <div className="mbody">
+                <h3>James A. Amann</h3>
+                <div className="role">Board of Directors</div>
+                <p>
+                  Brings deep familiarity with Connecticut's legislative and policy landscape to the board,
+                  helping guide CSHIC's strategy and stakeholder engagement.
+                </p>
+              </div>
+            </article>
+            <article className="member reveal">
+              <div className="avatar">
+                <div className="initials">RP</div>
+              </div>
+              <div className="mbody">
+                <h3>Ralph Piselli</h3>
+                <div className="role">Planning & Zoning Advisor</div>
+                <p>
+                  Advises CSHIC on planning, zoning, and land-use strategy — helping navigate municipal
+                  approvals and identify viable, community-fitting sites.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="partner" id="partner">
+        <div className="wrap">
+          <div className="sec-head reveal">
+            <div className="eyebrow">Building together</div>
+            <h2>Our development partner.</h2>
+            <p>We deliver with experienced builders who share our commitment to attainable, community-rooted homeownership.</p>
+          </div>
+          <div className="partner-box reveal">
+            <div className="partner-mark">
+              <span>
+                Cornerstone
+                <br />
+                Bridge
+                <small>Development Partner</small>
+              </span>
+            </div>
+            <div>
+              <div className="plabel">Development Partner</div>
+              <h3>Cornerstone Bridge Development</h3>
+              <p>
+                Cornerstone Bridge builds pathways to attainably priced condominiums — thoughtfully designed,
+                durable, transit-rich homes for the "missing middle." Their listen-first model and
+                homebuyer-education programs help residents move into ownership and begin building generational
+                wealth, strengthening communities one home at a time.
+              </p>
+              <a href="https://www.cornerstonebridge.com/" target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+                Visit Cornerstone Bridge <span className="arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div className="wrap">
+          <div className="contact-grid">
+            <div className="contact-info reveal">
+              <div className="eyebrow">Get involved</div>
+              <h2>Help build Connecticut's housing future.</h2>
+              <p className="lead">
+                Whether you're a municipal leader, landowner, funder, or neighbor who believes families
+                should be able to own a home where they work — we'd like to hear from you.
+              </p>
+              <div className="cinfo-row">
+                <svg className="ci-ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4h16v16H4z" />
+                  <path d="M4 6l8 6 8-6" />
+                </svg>
+                <div>
+                  <div className="ci-k">Email</div>
+                  <a className="ci-v" href={`mailto:${CONTACT}`}>{CONTACT}</a>
+                </div>
+              </div>
+              <div className="cinfo-row">
+                <svg className="ci-ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+                <div>
+                  <div className="ci-k">Registered office</div>
+                  <div className="ci-v">Milford, Connecticut</div>
+                </div>
+              </div>
+              <div className="cinfo-row">
+                <svg className="ci-ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 11l3 3 8-8" />
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                </svg>
+                <div>
+                  <div className="ci-k">Status</div>
+                  <div className="ci-v">CT nonstock corporation · 501(c)(3) in process</div>
+                </div>
+              </div>
+            </div>
+
+            <div className="cform reveal">
+              {sent ? (
+                <div className="form-ok">
+                  <h3>Your email app should open.</h3>
+                  <p>If it didn't, write us directly at {CONTACT}. We typically respond within a few business days.</p>
+                </div>
+              ) : (
+                <form onSubmit={sendMessage} noValidate>
+                  <div className="field">
+                    <label htmlFor="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" autoComplete="name" />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@email.com" autoComplete="email" />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="role">I'm reaching out as a…</label>
+                    <input type="text" id="role" name="role" placeholder="Funder, town official, landowner, neighbor…" />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="msg">Message</label>
+                    <textarea id="msg" name="msg" placeholder="Tell us how you'd like to get involved." />
+                  </div>
+                  {error ? <p className="form-error" role="alert">{error}</p> : null}
+                  <button type="submit" className="btn btn-primary">
+                    Send message <span className="arrow">→</span>
+                  </button>
+                  <p className="note">This form opens your email client. We typically respond within a few business days.</p>
+                </form>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div className="wrap">
+          <div className="foot-top">
+            <div>
+              <div className="foot-brand">
+                <Mark dark />
+                CSHIC
+              </div>
+              <p className="foot-blurb">
+                Constitution State Housing Initiative — building pathways to attainable homeownership and
+                stronger communities across Connecticut.
+              </p>
+            </div>
+            <div className="foot-col">
+              <h4>Explore</h4>
+              <a href="#mission">Mission</a>
+              <a href="#approach">Our Approach</a>
+              <a href="#impact">Why It Matters</a>
+              <a href="#leadership">Leadership</a>
+            </div>
+            <div className="foot-col">
+              <h4>Connect</h4>
+              <a href="#partner">Partners</a>
+              <a href="#contact">Get involved</a>
+              <a href={`mailto:${CONTACT}`}>{CONTACT}</a>
+              <a href="https://www.cornerstonebridge.com/" target="_blank" rel="noopener noreferrer">
+                Cornerstone Bridge
+              </a>
+            </div>
+          </div>
+          <div className="foot-legal">
+            <p>© {new Date().getFullYear()} Constitution State Housing Initiative. Milford, Connecticut.</p>
+            <span className="badge">CT nonstock corporation · 501(c)(3) application in process</span>
+          </div>
+        </div>
+      </footer>
+    </>
+  );
+}
