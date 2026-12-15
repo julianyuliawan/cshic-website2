@@ -29,6 +29,9 @@ jobs:
       # ./pages-dist as static files (GitHub Pages cannot run the Nitro server).
       - run: node scripts/build-github-pages.mjs
       - uses: actions/configure-pages@v5
+        with:
+          # Turn Pages on (source: GitHub Actions) if it is not enabled yet.
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./pages-dist
