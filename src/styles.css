@@ -378,6 +378,21 @@ section { padding: 96px 0; position: relative; }
   margin: 8px 0 14px;
 }
 .member p { color: var(--muted); font-size: 0.93rem; line-height: 1.55; }
+.member .member-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 16px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clay-deep);
+  transition: color 0.2s;
+}
+.member .member-link svg { width: 16px; height: 16px; fill: var(--ink); transition: fill 0.2s; }
+.member .member-link:hover { color: var(--clay); }
+.member .member-link:hover svg { fill: var(--clay); }
 
 .partner {
   background: var(--paper-2);
