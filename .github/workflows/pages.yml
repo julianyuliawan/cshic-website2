@@ -22,8 +22,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
+      # npm install (not npm ci): the committed package-lock.json is out of sync
+      # with package.json, which makes `npm ci` fail.
+      - run: npm install --no-audit --no-fund
       # Builds the app normally, then snapshots the server-rendered page into
       # ./pages-dist as static files (GitHub Pages cannot run the Nitro server).
       - run: node scripts/build-github-pages.mjs
