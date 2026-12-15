@@ -223,7 +223,7 @@ function Home() {
               <h3>Responsible, layered financing</h3>
               <p>
                 We combine the state and federal programs that make attainable homes possible — sources such
-                as LIHTC, DOH FLEX, HOME, and the Housing Tax Credit Contribution — so projects pencil out
+                as Community Investment Fund, DOH FLEX, HOME, and the Housing Tax Credit Contribution — so projects pencil out
                 without cutting corners on quality.
               </p>
               <span className="tag">LIHTC · FLEX · HOME · HTCC</span>
