@@ -355,8 +355,10 @@ function Home() {
               <div className="lab">priced-out buyers waiting for every attainably priced home that gets built.</div>
             </div>
             <div className="stat">
-              <div className="num">10,000s</div>
-              <div className="lab">of additional affordable units Connecticut is estimated to need.</div>
+              <div className="num">
+                100,000<em>+</em>
+              </div>
+              <div className="lab">additional affordable units Connecticut is estimated to need.</div>
             </div>
             <div className="stat">
               <div className="num">
