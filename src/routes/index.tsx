@@ -411,7 +411,15 @@ function Home() {
             </article>
             <article className="member reveal">
               <div className="avatar">
-                <div className="initials">JA</div>
+                <img
+                  className="initials photo"
+                  src="/team/james-amann.svg"
+                  alt="James A. Amann"
+                  width={64}
+                  height={64}
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
               <div className="mbody">
                 <h3>James A. Amann</h3>
