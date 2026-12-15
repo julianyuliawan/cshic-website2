@@ -79,7 +79,7 @@ nav { display: flex; align-items: center; justify-content: space-between; height
   font-size: 1.18rem;
   letter-spacing: -0.01em;
 }
-.brand .mark { width: 34px; height: 34px; flex: none; }
+.brand .mark { height: 46px; width: auto; flex: none; display: block; }
 .brand b { font-weight: 500; }
 .navlinks { display: flex; gap: 34px; align-items: center; }
 .navlinks a {
@@ -499,7 +499,17 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
   font-family: var(--serif);
   font-size: 1.15rem;
 }
-.foot-brand .mark { width: 32px; height: 32px; }
+/* Dark footer: navy shield edges fade into the ink background, so the mark sits
+   on a small cream tile. */
+.foot-brand .mark {
+  height: 50px;
+  width: auto;
+  display: block;
+  background: var(--paper);
+  padding: 5px 6px;
+  border-radius: 6px;
+  box-sizing: content-box;
+}
 .foot-col h4 {
   color: var(--paper);
   font-size: 0.74rem;

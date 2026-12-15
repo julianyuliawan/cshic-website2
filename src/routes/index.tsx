@@ -7,12 +7,15 @@ const CONTACT = "julianyuliawan@gmail.com";
 
 function Mark({ dark = false }: { dark?: boolean }) {
   return (
-    <svg className="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect x="1" y="1" width="38" height="38" rx="3" fill={dark ? "#22303d" : "#16202b"} />
-      <path d="M20 9 L31 17 V31 H9 V17 Z" stroke="#f7f2e9" strokeWidth="1.6" fill="none" />
-      <path d="M16 31 V22 H24 V31" stroke="#b1542d" strokeWidth="1.8" fill="none" />
-      <path d="M6 17 L20 7 L34 17" stroke="#b1542d" strokeWidth="1.8" fill="none" strokeLinejoin="round" />
-    </svg>
+    <img
+      className={`mark${dark ? " mark-dark" : ""}`}
+      src="/logo/cshic-logo.svg"
+      alt=""
+      aria-hidden="true"
+      width={212}
+      height={256}
+      decoding="async"
+    />
   );
 }
 
