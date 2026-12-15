@@ -143,15 +143,21 @@ function Home() {
           </div>
           <div className="hero-art anim d5">
             <div className="key-card">
-              <div className="kc-label">Our Mission</div>
-              <h3>Ownership, not just shelter.</h3>
-              <p>
-                We help middle-class households move from renting to owning — and from owning
-                to building lasting wealth.
-              </p>
-              <div className="kc-stat">
-                <div className="num">100+</div>
-                <div className="txt">priced-out buyers waiting for every attainably priced home built today.</div>
+              <div className="kc-pair">
+                <div className="kc-item">
+                  <h3 className="kc-label">Our Mission</h3>
+                  <p>
+                    To expand attainable homeownership pathways for Connecticut’s missing-middle
+                    households and essential workers, advancing affordability and stronger communities.
+                  </p>
+                </div>
+                <div className="kc-item">
+                  <h3 className="kc-label">Our Vision</h3>
+                  <p>
+                    Connecticut communities where missing-middle families and essential workers own quality
+                    homes, build lasting equity, and help create more resilient neighborhoods.
+                  </p>
+                </div>
               </div>
             </div>
             <div className="floater">

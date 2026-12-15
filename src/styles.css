@@ -206,15 +206,24 @@ nav { display: flex; align-items: center; justify-content: space-between; height
 }
 .key-card h3 { color: var(--paper); font-size: 1.55rem; margin: 14px 0 8px; line-height: 1.2; }
 .key-card p { font-size: 0.95rem; color: rgba(247, 242, 233, 0.72); margin-bottom: 24px; }
-.kc-stat {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
+.key-card h3.kc-label { font-family: var(--sans); line-height: inherit; }
+.kc-pair { display: grid; gap: 0; }
+.kc-pair .kc-item + .kc-item {
   border-top: 1px solid rgba(247, 242, 233, 0.14);
-  padding-top: 20px;
+  margin-top: 24px;
+  padding-top: 24px;
 }
-.kc-stat .num { font-family: var(--serif); font-size: 2.6rem; color: var(--paper); line-height: 1; }
-.kc-stat .txt { font-size: 0.85rem; color: rgba(247, 242, 233, 0.72); line-height: 1.4; }
+@media (min-width: 561px) {
+  /* keep the overlapping note below the card clear of the Vision text */
+  .key-card { padding-bottom: 64px; }
+}
+.key-card .kc-item p {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  line-height: 1.4;
+  color: rgba(247, 242, 233, 0.88);
+  margin: 12px 0 0;
+}
 .floater {
   position: absolute;
   left: -26px;
