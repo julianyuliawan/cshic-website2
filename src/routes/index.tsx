@@ -366,7 +366,7 @@ function Home() {
             </div>
             <div className="stat">
               <div className="num">
-                100,000<em>+</em>
+                140,000<em>+</em>
               </div>
               <div className="lab">additional affordable units Connecticut is estimated to need.</div>
             </div>
@@ -377,13 +377,6 @@ function Home() {
               <div className="lab">affordability horizon CSHIC targets, keeping homes attainable for the long run.</div>
             </div>
           </div>
-          <p className="src">
-            Buyer-demand figure adapted from the Joint Center for Housing Studies of Harvard University;
-            statewide shortage estimate per Connecticut housing-need assessments.{" "}
-            <a href="https://www.jchs.harvard.edu/" target="_blank" rel="noopener noreferrer">
-              jchs.harvard.edu
-            </a>
-          </p>
         </div>
       </section>
 
