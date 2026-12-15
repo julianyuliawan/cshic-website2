@@ -283,19 +283,14 @@ function Home() {
           <div className="sec-head reveal">
             <div className="eyebrow">Our programs</div>
             <h2>How We Create Impact</h2>
-            <p>
-              We organize our work around five focused program pillars. Each pillar advances our mission of
-              expanding attainable homeownership pathways for Connecticut’s missing-middle households and
-              essential workers—while building stronger, more resilient communities.
-            </p>
+            <p>We organize our work around five focused program pillars.</p>
           </div>
           <div className="pillar-grid">
             <article className="pillar-card reveal">
               <div className="pnum" aria-hidden="true">1.</div>
               <h3><span className="sr-only">1. </span>Homeownership Pathways</h3>
               <p>
-                This is the heart of our work. We create practical pathways that help missing-middle families
-                and essential workers successfully purchase homes. This includes supporting households through
+                This is the heart of our work. We create practical pathways: supporting households through
                 the purchase process, building strong pipelines of mortgage-ready buyers, and developing
                 partnerships that open real ownership opportunities.
               </p>
@@ -314,8 +309,8 @@ function Home() {
               <h3><span className="sr-only">3. </span>Advocacy &amp; Systems Awareness</h3>
               <p>
                 We work to improve the larger conditions that make homeownership possible. By engaging
-                decision-makers, employers, and community leaders, we help expand awareness of the barriers
-                facing missing-middle households and essential workers and support solutions that increase
+                decision-makers, employers, and community leaders, we expand awareness to the barriers
+                facing missing-middle households and essential workers. Then, we support solutions that increase
                 attainable ownership opportunities across Connecticut.
               </p>
             </article>
