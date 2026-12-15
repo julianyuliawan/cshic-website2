@@ -390,7 +390,15 @@ function Home() {
           <div className="team-grid">
             <article className="member reveal">
               <div className="avatar">
-                <div className="initials">JY</div>
+                <img
+                  className="initials photo"
+                  src="/team/julian-yuliawan.svg"
+                  alt="Julian Yuliawan"
+                  width={64}
+                  height={64}
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
               <div className="mbody">
                 <h3>Julian Yuliawan</h3>
