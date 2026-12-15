@@ -171,45 +171,39 @@ function Home() {
       <section className="mission" id="mission">
         <div className="wrap">
           <div className="sec-head reveal">
-            <div className="eyebrow">What guides us</div>
-            <h2>Connecticut's housing crisis is solvable — with the right partners and principles.</h2>
-            <p>
-              CSHIC exists to expand attainable homeownership for middle-class households and to
-              strengthen the communities those homes anchor. Four principles shape every project we pursue.
-            </p>
+            <h2>Core Values</h2>
+            <p>These values guide how we pursue our mission and move toward our vision.</p>
           </div>
           <div className="values reveal">
             <div className="value">
-              <div className="vnum">i.</div>
-              <h3>Listen first</h3>
-              <p>
-                We begin with a neighborhood and its stakeholders — residents, local officials, and lenders —
-                and build solutions that fit, not formulas imposed from outside.
-              </p>
+              <div className="vnum">01</div>
+              <h3>Equity</h3>
+              <p>We deliberately expand access and remove barriers so that missing-middle households and essential workers have a fair chance at homeownership and the stability it brings.</p>
             </div>
             <div className="value">
-              <div className="vnum">ii.</div>
-              <h3>Ownership-focused</h3>
-              <p>
-                Renting keeps families in place; ownership lets them build equity. We prioritize clear,
-                durable pathways to owning a home.
-              </p>
+              <div className="vnum">02</div>
+              <h3>Opportunity</h3>
+              <p>We create real, practical pathways to ownership that help families build lasting equity and improve their lives.</p>
             </div>
             <div className="value">
-              <div className="vnum">iii.</div>
-              <h3>Built to last</h3>
-              <p>
-                Efficient, durable, neighborhood-compatible homes paired with affordability protections that
-                endure for decades, not just a sale cycle.
-              </p>
+              <div className="vnum">03</div>
+              <h3>Quality</h3>
+              <p>We pursue high-quality homes and high-quality processes because ownership should strengthen both individual households and the neighborhoods they live in.</p>
             </div>
             <div className="value">
-              <div className="vnum">iv.</div>
-              <h3>Partnership over conflict</h3>
-              <p>
-                We favor collaboration with towns and proven developers, using state policy tools thoughtfully
-                rather than as a first resort.
-              </p>
+              <div className="vnum">04</div>
+              <h3>Partnership</h3>
+              <p>We work collaboratively with municipalities, employers, lenders, and community organizations because lasting results require shared effort.</p>
+            </div>
+            <div className="value">
+              <div className="vnum">05</div>
+              <h3>Stewardship</h3>
+              <p>We manage resources, relationships, and opportunities responsibly so that the pathways we open remain sustainable for future families.</p>
+            </div>
+            <div className="value">
+              <div className="vnum">06</div>
+              <h3>Resilience</h3>
+              <p>We support homes and communities that endure, helping families stay housed and neighborhoods remain strong over time.</p>
             </div>
           </div>
         </div>

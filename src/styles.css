@@ -251,19 +251,32 @@ section { padding: 96px 0; position: relative; }
   border-top: 1px solid var(--line-soft);
   border-bottom: 1px solid var(--line-soft);
 }
+.mission .sec-head h2 { margin-top: 0; }
 .values {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 0;
   border: 1px solid var(--line);
   border-radius: 3px;
   overflow: hidden;
   background: var(--paper);
 }
-.value { padding: 34px 28px; border-right: 1px solid var(--line-soft); transition: background 0.3s; }
-.value:last-child { border-right: none; }
+.value {
+  padding: 34px 28px;
+  border-right: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  transition: background 0.3s;
+}
+.value:nth-child(3n) { border-right: none; }
+.value:nth-child(n + 4) { border-bottom: none; }
 .value:hover { background: var(--paper-2); }
-.value .vnum { font-family: var(--serif); font-size: 1.1rem; color: var(--clay); font-style: italic; }
+.value .vnum {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--clay);
+  line-height: 1;
+}
 .value h3 { font-size: 1.22rem; margin: 16px 0 10px; }
 .value p { font-size: 0.93rem; color: var(--muted); line-height: 1.55; }
 
@@ -590,9 +603,10 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
   .hero .wrap { grid-template-columns: 1fr; gap: 48px; }
   .hero-art { order: -1; max-width: 420px; }
   .values { grid-template-columns: 1fr 1fr; }
-  .value:nth-child(2) { border-right: none; }
-  .value:nth-child(1),
-  .value:nth-child(2) { border-bottom: 1px solid var(--line-soft); }
+  .value:nth-child(3n) { border-right: 1px solid var(--line-soft); }
+  .value:nth-child(2n) { border-right: none; }
+  .value:nth-child(n + 4) { border-bottom: 1px solid var(--line-soft); }
+  .value:nth-child(n + 5) { border-bottom: none; }
   .approach-grid { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr; border-top: none; }
   .stat { border-right: none; border-top: 1px solid rgba(247, 242, 233, 0.14); }
@@ -625,7 +639,9 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
 @media (max-width: 560px) {
   .wrap { padding: 0 22px; }
   .values { grid-template-columns: 1fr; }
-  .value { border-right: none; border-bottom: 1px solid var(--line-soft); }
+  .value,
+  .value:nth-child(3n) { border-right: none; }
+  .value:nth-child(n + 5) { border-bottom: 1px solid var(--line-soft); }
   .value:last-child { border-bottom: none; }
   section { padding: 72px 0; }
   .hero { padding: 64px 0; }
