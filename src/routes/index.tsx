@@ -108,7 +108,7 @@ function Home() {
         <div className="hero-grid" />
         <div className="wrap">
           <div className="hero-copy">
-            <div className="eyebrow anim d1">Constitution State Housing Initiative · Connecticut</div>
+            <div className="eyebrow anim d1">Constitution State Housing Initiative Coalition</div>
             <h1 className="anim d2">
               Building pathways to <em>attainable homeownership</em> across Connecticut.
             </h1>
