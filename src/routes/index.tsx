@@ -226,7 +226,7 @@ function Home() {
                 as Community Investment Fund, DOH FLEX, HOME, and the Housing Tax Credit Contribution — so projects pencil out
                 without cutting corners on quality.
               </p>
-              <span className="tag">LIHTC · FLEX · HOME · HTCC</span>
+              <span className="tag">CIF · FLEX · HOME · HTCC</span>
             </div>
             <div className="app-card reveal">
               <div className="ico">
