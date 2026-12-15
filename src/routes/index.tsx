@@ -148,7 +148,7 @@ function Home() {
             <div className="eyebrow">What guides us</div>
             <h2>Connecticut's housing crisis is solvable — with the right partners and principles.</h2>
             <p>
-              CSHIC exists to expand attainable homeownership for low- and moderate-income households and to
+              CSHIC exists to expand attainable homeownership for middle-class households and to
               strengthen the communities those homes anchor. Four principles shape every project we pursue.
             </p>
           </div>
