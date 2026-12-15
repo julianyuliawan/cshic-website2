@@ -405,7 +405,7 @@ function Home() {
               </div>
               <div className="mbody">
                 <h3>Julian Yuliawan</h3>
-                <div className="role">Founder & CEO</div>
+                <div className="role">Founder &amp; Executive Director</div>
                 <p>
                   A public-sector entrepreneur who founded CSHIC to advance
                   attainable homeownership and community development across Connecticut.
