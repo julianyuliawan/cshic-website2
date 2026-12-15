@@ -80,6 +80,7 @@ function Home() {
             <div className={`navlinks${menuOpen ? " open" : ""}`} id="navlinks">
               <a href="#mission" onClick={closeMenu}>Mission</a>
               <a href="#approach" onClick={closeMenu}>Our Approach</a>
+              <a href="#pillars" onClick={closeMenu}>Our Impact</a>
               <a href="#impact" onClick={closeMenu}>Why It Matters</a>
               <a href="#leadership" onClick={closeMenu}>Leadership</a>
               <a href="#partner" onClick={closeMenu}>Partners</a>
@@ -253,6 +254,82 @@ function Home() {
               </p>
               <span className="tag">Homeownership readiness</span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="pillars" id="pillars">
+        <div className="wrap">
+          <div className="sec-head reveal">
+            <div className="eyebrow">Our programs</div>
+            <h2>How We Create Impact</h2>
+            <p>
+              We organize our work around five focused program pillars. Each pillar advances our mission of
+              expanding attainable homeownership pathways for Connecticut’s missing-middle households and
+              essential workers—while building stronger, more resilient communities.
+            </p>
+          </div>
+          <div className="pillar-grid">
+            <article className="pillar-card reveal">
+              <div className="pnum" aria-hidden="true">1.</div>
+              <h3><span className="sr-only">1. </span>Homeownership Pathways</h3>
+              <p>
+                This is the heart of our work. We create practical pathways that help missing-middle families
+                and essential workers successfully purchase homes. This includes supporting households through
+                the purchase process, building strong pipelines of mortgage-ready buyers, and developing
+                partnerships that open real ownership opportunities.
+              </p>
+            </article>
+            <article className="pillar-card reveal">
+              <div className="pnum" aria-hidden="true">2.</div>
+              <h3><span className="sr-only">2. </span>Education &amp; Financial Empowerment</h3>
+              <p>
+                We prepare people for successful homeownership through education, financial coaching, and
+                credit-building support. Our goal is simple: help households become ready to buy—and stay
+                ready—so they can move confidently into ownership.
+              </p>
+            </article>
+            <article className="pillar-card reveal">
+              <div className="pnum" aria-hidden="true">3.</div>
+              <h3><span className="sr-only">3. </span>Advocacy &amp; Systems Awareness</h3>
+              <p>
+                We work to improve the larger conditions that make homeownership possible. By engaging
+                decision-makers, employers, and community leaders, we help expand awareness of the barriers
+                facing missing-middle households and essential workers and support solutions that increase
+                attainable ownership opportunities across Connecticut.
+              </p>
+            </article>
+            <article className="pillar-card reveal">
+              <div className="pnum" aria-hidden="true">4.</div>
+              <h3><span className="sr-only">4. </span>Support &amp; Retention Services</h3>
+              <p>
+                Buying a home is only the beginning. We provide post-purchase support and early assistance so
+                new homeowners can stay successfully housed, protect their investment, and continue building
+                equity over time.
+              </p>
+            </article>
+            <article className="pillar-card reveal">
+              <div className="pnum" aria-hidden="true">5.</div>
+              <h3><span className="sr-only">5. </span>Workforce Partnerships &amp; Training</h3>
+              <p>
+                We partner with employers of essential workers and create clear referral pathways into our
+                education and ownership programs. These partnerships help connect the people who keep our
+                communities running with real opportunities to own a home.
+              </p>
+            </article>
+          </div>
+          <div className="measure reveal">
+            <h3>How We Measure Success</h3>
+            <p>
+              We track clear results under each pillar, including the number of households that complete
+              education programs, become mortgage-ready, successfully purchase homes, and receive ongoing
+              support after closing. We also measure the strength of our partnerships and our progress in
+              raising awareness and improving systems that affect attainable homeownership.
+            </p>
+            <p>
+              Every program dollar is directed toward these pillars. This focused approach helps us stay
+              accountable to the families we serve, our partners, and the communities we work in.
+            </p>
           </div>
         </div>
       </section>
@@ -477,6 +554,7 @@ function Home() {
               <h4>Explore</h4>
               <a href="#mission">Mission</a>
               <a href="#approach">Our Approach</a>
+              <a href="#pillars">Our Impact</a>
               <a href="#impact">Why It Matters</a>
               <a href="#leadership">Leadership</a>
             </div>

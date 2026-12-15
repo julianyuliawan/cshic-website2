@@ -598,3 +598,75 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
   button:not(:disabled),
   [role="button"]:not(:disabled) { cursor: pointer; }
 }
+
+/* How We Create Impact — five program pillars */
+.pillars {
+  background: var(--paper-2);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+.pillars .sec-head { max-width: 760px; }
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 26px;
+}
+.pillar-card {
+  grid-column: span 2;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 34px 30px 36px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.pillar-card:hover { transform: translateY(-4px); box-shadow: 0 24px 48px -28px rgba(22, 32, 43, 0.4); }
+.pillar-card:nth-child(4) { grid-column: 2 / span 2; }
+.pillar-card:nth-child(5) { grid-column: 4 / span 2; }
+.pillar-card .pnum {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--clay);
+  line-height: 1;
+}
+.pillar-card h3 { font-size: 1.32rem; line-height: 1.15; margin: 16px 0 12px; }
+.pillar-card p { color: var(--muted); font-size: 0.97rem; line-height: 1.6; }
+.measure {
+  margin-top: 26px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 3px;
+  padding: 48px 48px 50px;
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 18px 48px;
+}
+.measure h3 { color: var(--paper); font-size: 1.9rem; grid-row: span 2; }
+.measure p { color: rgba(247, 242, 233, 0.72); font-size: 1rem; line-height: 1.65; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 900px) {
+  .pillar-grid { grid-template-columns: 1fr 1fr; }
+  .pillar-card,
+  .pillar-card:nth-child(4),
+  .pillar-card:nth-child(5) { grid-column: auto; }
+  .pillar-card:nth-child(5) { grid-column: 1 / -1; }
+  .measure { grid-template-columns: 1fr; padding: 40px 32px; }
+  .measure h3 { grid-row: auto; }
+}
+@media (max-width: 560px) {
+  .pillar-grid { grid-template-columns: 1fr; gap: 18px; }
+  .pillar-card:nth-child(5) { grid-column: auto; }
+  .pillar-card { padding: 28px 24px 30px; }
+  .measure { padding: 32px 24px; }
+}
