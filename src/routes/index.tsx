@@ -336,10 +336,8 @@ function Home() {
           <div className="measure reveal">
             <h3>How We Measure Success</h3>
             <p>
-              We track clear results under each pillar, including the number of households that complete
-              education programs, become mortgage-ready, successfully purchase homes, and receive ongoing
-              support after closing. We also measure the strength of our partnerships and our progress in
-              raising awareness and improving systems that affect attainable homeownership.
+              We track clear results under each pillar, measure the strength of our partnerships, define our
+              progress in raising awareness, and quantify improving systems that affect attainable homeownership.
             </p>
             <p>
               Every program dollar is directed toward these pillars. This focused approach helps us stay
