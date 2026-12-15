@@ -12,7 +12,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "CSHIC is a Connecticut nonprofit building pathways to attainable homeownership for low- and moderate-income households across the state.",
+          "CSHIC is a Connecticut nonprofit building pathways to attainable homeownership for middle-class households across the state.",
       },
       { name: "theme-color", content: "#16202b" },
     ],

@@ -126,7 +126,7 @@ function Home() {
               <div className="kc-label">Our Mission</div>
               <h3>Ownership, not just shelter.</h3>
               <p>
-                We help low- and moderate-income households move from renting to owning — and from owning
+                We help middle-class households move from renting to owning — and from owning
                 to building lasting wealth.
               </p>
               <div className="kc-stat">
