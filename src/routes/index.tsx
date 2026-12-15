@@ -472,6 +472,10 @@ function Home() {
                   Advises CSHIC on planning, zoning, and land-use strategy — helping navigate municipal
                   approvals and identify viable, community-fitting sites.
                 </p>
+                <LinkedInLink
+                  href="https://www.linkedin.com/in/ralph-piselli-2021/"
+                  label="Ralph Piselli on LinkedIn"
+                />
               </div>
             </article>
           </div>
