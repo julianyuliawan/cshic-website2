@@ -592,7 +592,7 @@ function Home() {
                 </span>
               </div>
               <p className="foot-blurb">
-                Constitution State Housing Initiative — building pathways to attainable homeownership and
+                Constitution State Housing Initiative Coalition — building pathways to attainable homeownership and
                 stronger communities across Connecticut.
               </p>
             </div>
@@ -615,7 +615,7 @@ function Home() {
             </div>
           </div>
           <div className="foot-legal">
-            <p>© {new Date().getFullYear()} Constitution State Housing Initiative. Milford, Connecticut.</p>
+            <p>© {new Date().getFullYear()} Constitution State Housing Initiative Coalition. Milford, Connecticut.</p>
             <span className="badge">CT nonstock corporation · 501(c)(3) application in process</span>
           </div>
         </div>

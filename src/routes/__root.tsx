@@ -8,7 +8,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Constitution State Housing Initiative — Attainable Homeownership in Connecticut" },
+      { title: "Constitution State Housing Initiative Coalition — Attainable Homeownership in Connecticut" },
       {
         name: "description",
         content:
