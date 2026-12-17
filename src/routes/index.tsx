@@ -592,8 +592,7 @@ function Home() {
                 </span>
               </div>
               <p className="foot-blurb">
-                Constitution State Housing Initiative Coalition — building pathways to attainable homeownership and
-                stronger communities across Connecticut.
+                Building stronger communities across Connecticut.
               </p>
             </div>
             <div className="foot-col">
