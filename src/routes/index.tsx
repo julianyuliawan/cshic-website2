@@ -148,8 +148,8 @@ function Home() {
                 <div className="kc-item">
                   <h3 className="kc-label">Our Mission</h3>
                   <p>
-                    To expand attainable homeownership pathways for Connecticut’s missing-middle
-                    households and essential workers, advancing affordability and stronger communities.
+                    To expand attainable homeownership pathways for Connecticut, advancing affordability
+                    and stronger communities.
                   </p>
                 </div>
                 <div className="kc-item">
