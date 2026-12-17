@@ -308,11 +308,11 @@ function Home() {
             <article className="pillar-card reveal">
               <div className="pnum" aria-hidden="true">3.</div>
               <h3><span className="sr-only">3. </span>Advocacy &amp; Systems Awareness</h3>
+              <p>We work to improve the larger conditions that make homeownership possible.</p>
               <p>
-                We work to improve the larger conditions that make homeownership possible. By engaging
-                decision-makers, employers, and community leaders, we expand awareness to the barriers
-                facing missing-middle households and essential workers. Then, we support solutions that increase
-                attainable ownership opportunities across Connecticut.
+                By engaging decision-makers, employers, and community leaders, we expand awareness to the barriers
+                forming Connecticut’s housing crisis. Then, we support solutions that increase attainable ownership
+                opportunities across Connecticut.
               </p>
             </article>
             <article className="pillar-card reveal">

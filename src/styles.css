@@ -713,6 +713,7 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
 }
 .pillar-card h3 { font-size: 1.32rem; line-height: 1.15; margin: 16px 0 12px; }
 .pillar-card p { color: var(--muted); font-size: 0.97rem; line-height: 1.6; }
+.pillar-card p + p { margin-top: 0.8em; }
 .measure {
   margin-top: 26px;
   background: var(--ink);
