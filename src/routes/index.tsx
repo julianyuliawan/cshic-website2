@@ -215,8 +215,8 @@ function Home() {
             <div className="eyebrow">How we work</div>
             <h2>A practical, layered approach to getting homes built.</h2>
             <p>
-              Affordable housing is hard because financing, site control, and municipal approvals all have to
-              line up at once. We bring those pieces together.
+              Attainable housing is difficult because financing, site control, and municipal approvals all have to
+              align. We bring those pieces together.
             </p>
           </div>
           <div className="approach-grid">
