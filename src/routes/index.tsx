@@ -378,7 +378,7 @@ function Home() {
               <div className="num">
                 140,000<em>+</em>
               </div>
-              <div className="lab">additional affordable units Connecticut is estimated to need.</div>
+              <div className="lab">new housing units Connecticut is estimated to need.</div>
             </div>
             <div className="stat">
               <div className="num">
@@ -387,6 +387,21 @@ function Home() {
               <div className="lab">affordability horizon CSHIC targets, keeping homes attainable for the long run.</div>
             </div>
           </div>
+          <p className="src">
+            Buyer-demand figure adapted from the{" "}
+            <a href="https://www.jchs.harvard.edu/" target="_blank" rel="noopener noreferrer">
+              Joint Center for Housing Studies of Harvard University
+            </a>
+            ; 10-year statewide target of 143,784 new units across all price points per the{" "}
+            <a
+              href="https://ctmaps.maps.arcgis.com/sharing/rest/content/items/ef8ac1082ee54a05b2673d43ee9a8e69/data"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Connecticut Office of Policy and Management’s 2026 Regional Housing Needs Program Report
+            </a>
+            .
+          </p>
         </div>
       </section>
 
