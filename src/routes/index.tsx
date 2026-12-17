@@ -10,7 +10,7 @@ function Mark({ dark = false }: { dark?: boolean }) {
     <img
       className={`mark${dark ? " mark-dark" : ""}`}
       src="/logo/cshic-logo.svg"
-      alt=""
+      alt="CSHIC logo"
       aria-hidden="true"
       width={212}
       height={256}

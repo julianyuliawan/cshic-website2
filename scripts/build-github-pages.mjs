@@ -55,7 +55,7 @@ const server = spawn(srvx, ["--host", "127.0.0.1", "--port", String(port), serve
 
 try {
   await waitFor(base + "/");
-  const indexHtml = await getText("/");
+  let indexHtml = await getText("/");
   if (!indexHtml.includes("<html") || !/\/assets\//.test(indexHtml)) {
     throw new Error("Rendered / did not look like the site HTML");
   }
@@ -69,6 +69,11 @@ try {
   rmSync(outDir, { recursive: true, force: true });
   mkdirSync(outDir, { recursive: true });
   cpSync(staticDir, outDir, { recursive: true });
+  // The platform head injector strips og:url and does not re-add it, so add it
+  // here for the static GitHub Pages output.
+  if (!/property="og:url"/.test(indexHtml)) {
+    indexHtml = indexHtml.replace(/<\/head>/i, '<meta property="og:url" content="https://cshic.org/"/></head>');
+  }
   writeFileSync(join(outDir, "index.html"), indexHtml);
   // GitHub Pages serves 404.html for unknown paths.
   writeFileSync(join(outDir, "404.html"), indexHtml);
