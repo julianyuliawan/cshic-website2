@@ -81,6 +81,16 @@ nav { display: flex; align-items: center; justify-content: space-between; height
 }
 .brand .mark { height: 46px; width: auto; flex: none; display: block; }
 .brand b { font-weight: 500; }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-sub {
+  font-family: var(--sans);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-top: 3px;
+  white-space: nowrap;
+}
 .navlinks { display: flex; gap: 34px; align-items: center; }
 .navlinks a {
   font-size: 0.92rem;
@@ -530,6 +540,7 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
   padding-bottom: 44px;
   border-bottom: 1px solid rgba(247, 242, 233, 0.14);
 }
+.foot-brand .brand-sub { color: rgba(247, 242, 233, 0.62); font-weight: 500; }
 .foot-brand {
   display: flex;
   align-items: center;
@@ -634,8 +645,21 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
   .navlinks .nav-cta { text-align: center; margin-top: 14px; border-bottom: none; }
   .burger { display: block; }
 }
+/* Narrow desktop: tighten nav spacing slightly, and let the lockup's full name
+   wrap cleanly onto two lines, so it doesn't crowd the nav. */
+@media (min-width: 901px) and (max-width: 1180px) {
+  .navlinks { gap: 20px; }
+}
+@media (min-width: 901px) and (max-width: 1060px) {
+  .navlinks { gap: 14px; }
+  .brand .brand-sub { white-space: normal; max-width: 150px; line-height: 1.2; text-wrap: balance; }
+}
+
 @media (max-width: 560px) {
   .wrap { padding: 0 22px; }
+  .brand { gap: 10px; }
+  .brand .brand-sub { font-size: 0.6rem; letter-spacing: 0.02em; }
+  .foot-brand .brand-sub { white-space: normal; }
   .values { grid-template-columns: 1fr; }
   .value,
   .value:nth-child(3n) { border-right: none; }
@@ -645,6 +669,11 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
   .hero { padding: 64px 0; }
   .floater { position: relative; left: 0; bottom: 0; margin-top: 16px; max-width: none; }
   .foot-top { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 350px) {
+  .brand { gap: 8px; }
+  .brand .brand-sub { font-size: 0.53rem; letter-spacing: 0.01em; }
 }
 
 @layer base {

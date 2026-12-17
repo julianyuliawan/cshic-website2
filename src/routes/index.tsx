@@ -93,8 +93,9 @@ function Home() {
           <nav>
             <a href="#top" className="brand" aria-label="CSHIC home">
               <Mark />
-              <span>
+              <span className="brand-text">
                 <b>CSHIC</b>
+                <small className="brand-sub">Constitution State Housing Initiative Coalition</small>
               </span>
             </a>
             <div className={`navlinks${menuOpen ? " open" : ""}`} id="navlinks">
@@ -585,7 +586,10 @@ function Home() {
             <div>
               <div className="foot-brand">
                 <Mark dark />
-                CSHIC
+                <span className="brand-text">
+                  CSHIC
+                  <small className="brand-sub">Constitution State Housing Initiative Coalition</small>
+                </span>
               </div>
               <p className="foot-blurb">
                 Constitution State Housing Initiative — building pathways to attainable homeownership and
