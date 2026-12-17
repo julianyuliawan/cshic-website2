@@ -290,10 +290,10 @@ function Home() {
             <article className="pillar-card reveal">
               <div className="pnum" aria-hidden="true">1.</div>
               <h3><span className="sr-only">1. </span>Homeownership Pathways</h3>
+              <p>This is the heart of our work.</p>
               <p>
-                This is the heart of our work. We create practical pathways: supporting households through
-                the purchase process, building strong pipelines of mortgage-ready buyers, and developing
-                partnerships that open real ownership opportunities.
+                We create practical pathways: supporting households through the purchase process, building strong
+                pipelines of mortgage-ready buyers, and developing partnerships that open real ownership opportunities.
               </p>
             </article>
             <article className="pillar-card reveal">
@@ -301,8 +301,11 @@ function Home() {
               <h3><span className="sr-only">2. </span>Education &amp; Financial Empowerment</h3>
               <p>
                 We prepare people for successful homeownership through education, financial coaching, and
-                credit-building support. Our goal is simple: help households become ready to buy—and stay
-                ready—so they can move confidently into ownership.
+                credit-building support.
+              </p>
+              <p>
+                Our goal is simple: help households become ready to buy—and stay ready—so they can move confidently
+                into ownership.
               </p>
             </article>
             <article className="pillar-card reveal">
@@ -311,26 +314,32 @@ function Home() {
               <p>We work to improve the larger conditions that make homeownership possible.</p>
               <p>
                 By engaging decision-makers, employers, and community leaders, we expand awareness to the barriers
-                forming Connecticut’s housing crisis. Then, we support solutions that increase attainable ownership
-                opportunities across Connecticut.
+                forming Connecticut’s housing crisis.
+              </p>
+              <p>
+                Then, we support solutions that remove these barriers to increase attainable ownership opportunities
+                across Connecticut.
               </p>
             </article>
             <article className="pillar-card reveal">
               <div className="pnum" aria-hidden="true">4.</div>
               <h3><span className="sr-only">4. </span>Support &amp; Retention Services</h3>
+              <p>Buying a home is only the beginning.</p>
               <p>
-                Buying a home is only the beginning. We provide post-purchase support and early assistance so
-                new homeowners can stay successfully housed, protect their investment, and continue building
-                equity over time.
+                We provide post-purchase support and early assistance so new homeowners can stay successfully housed,
+                protect their investment, and continue building equity over time.
               </p>
             </article>
             <article className="pillar-card reveal">
               <div className="pnum" aria-hidden="true">5.</div>
               <h3><span className="sr-only">5. </span>Workforce Partnerships &amp; Training</h3>
               <p>
-                We partner with employers of essential workers to create clear referral pathways into our
-                education and ownership programs. These partnerships help connect the people who keep our
-                communities running with real opportunities to own a home.
+                We partner with essential work employers to create clear referral pathways into our education and
+                ownership programs.
+              </p>
+              <p>
+                These partnerships help connect the people who keep our communities running with real opportunities to
+                own a home.
               </p>
             </article>
           </div>
