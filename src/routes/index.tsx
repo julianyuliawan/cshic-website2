@@ -327,7 +327,7 @@ function Home() {
               <div className="pnum" aria-hidden="true">5.</div>
               <h3><span className="sr-only">5. </span>Workforce Partnerships &amp; Training</h3>
               <p>
-                We partner with employers of essential workers and create clear referral pathways into our
+                We partner with employers of essential workers to create clear referral pathways into our
                 education and ownership programs. These partnerships help connect the people who keep our
                 communities running with real opportunities to own a home.
               </p>
