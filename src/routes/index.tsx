@@ -178,7 +178,7 @@ function Home() {
             <div className="value">
               <div className="vnum">01</div>
               <h3>Equity</h3>
-              <p>We deliberately expand access and remove barriers so that missing-middle households and essential workers have a fair chance at homeownership and the stability it brings.</p>
+              <p>We deliberately expand access by removing barriers, ensuring missing-middle households and essential workers have a fair chance at homeownership and the stability it brings.</p>
             </div>
             <div className="value">
               <div className="vnum">02</div>
@@ -188,7 +188,7 @@ function Home() {
             <div className="value">
               <div className="vnum">03</div>
               <h3>Quality</h3>
-              <p>We pursue high-quality homes and high-quality processes because ownership should strengthen both individual households and the neighborhoods they live in.</p>
+              <p>We pursue high-quality homes and processes because ownership should strengthen both individual households, as well as the neighborhoods they live in.</p>
             </div>
             <div className="value">
               <div className="vnum">04</div>
@@ -203,7 +203,7 @@ function Home() {
             <div className="value">
               <div className="vnum">06</div>
               <h3>Resilience</h3>
-              <p>We support homes and communities that endure, helping families stay housed and neighborhoods remain strong over time.</p>
+              <p>By supporting homes and communities, we help families stay housed to strengthen neighborhoods over time.</p>
             </div>
           </div>
         </div>
