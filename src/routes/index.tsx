@@ -468,6 +468,30 @@ function Home() {
               <div className="avatar">
                 <img
                   className="initials photo"
+                  src="/team/carol-cruz.svg"
+                  alt="Carol Cruz"
+                  width={64}
+                  height={64}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="mbody">
+                <h3>Carol Cruz</h3>
+                <div className="role">Board of Directors</div>
+                <p>
+                  Carol’s nonprofit experience includes founding the R.E.A.C.H. OUT Project (Recovery,
+                  Education, Advocacy, Community, and Hope) in 2014, a community-based organization established
+                  to assist individuals and families affected by substance use disorder and mental health
+                  challenges.
+                </p>
+                <LinkedInLink href="https://www.linkedin.com/in/carollcruz/" label="Carol Cruz on LinkedIn" />
+              </div>
+            </article>
+            <article className="member reveal">
+              <div className="avatar">
+                <img
+                  className="initials photo"
                   src="/team/ralph-piselli.svg"
                   alt="Ralph Piselli"
                   width={64}

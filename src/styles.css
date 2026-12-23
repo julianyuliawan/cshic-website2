@@ -361,7 +361,8 @@ section { padding: 96px 0; position: relative; }
 .impact .src { margin-top: 30px; font-size: 0.78rem; color: rgba(247, 242, 233, 0.4); }
 .impact .src a { color: rgba(247, 242, 233, 0.6); text-decoration: underline; text-underline-offset: 2px; }
 
-.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+/* Four leadership cards: 2x2 on desktop so no card sits alone on a row. */
+.team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
 .member {
   background: var(--paper);
   border: 1px solid var(--line);
