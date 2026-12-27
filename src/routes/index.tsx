@@ -368,7 +368,7 @@ function Home() {
             <h2>Across Connecticut, families who work here increasingly can't afford to own here.</h2>
             <p className="sub">
               Rising costs have priced a generation of households out of homeownership. Closing that gap takes
-              durable affordable supply — and the patient, mission-driven capital to build it.
+              durable, attainable supply — and the patient, mission-driven capital to build it.
             </p>
           </div>
           <div className="stats reveal">
