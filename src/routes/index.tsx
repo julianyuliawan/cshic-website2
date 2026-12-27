@@ -485,9 +485,8 @@ function Home() {
                 <div className="role">Board of Directors</div>
                 <p>
                   Carol’s nonprofit experience includes founding the R.E.A.C.H. OUT Project (Recovery,
-                  Education, Advocacy, Community, and Hope) in 2014, a community-based organization established
-                  to assist individuals and families affected by substance use disorder and mental health
-                  challenges.
+                  Education, Advocacy, Community, and Hope) in 2014. Her specializations include being a
+                  certified peer professional, AI consultant, coach, trainer, author, and podcast host.
                 </p>
                 <LinkedInLink href="https://www.linkedin.com/in/carollcruz/" label="Carol Cruz on LinkedIn" />
               </div>
