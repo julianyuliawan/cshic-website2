@@ -729,6 +729,7 @@ footer { background: var(--ink); color: rgba(247, 242, 233, 0.7); padding: 64px 
 }
 .measure h3 { color: var(--paper); font-size: 1.9rem; grid-row: span 2; }
 .measure p { color: rgba(247, 242, 233, 0.72); font-size: 1rem; line-height: 1.65; }
+.measure-copy p + p { margin-top: 0.8em; }
 .sr-only {
   position: absolute;
   width: 1px;

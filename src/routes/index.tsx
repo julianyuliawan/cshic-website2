@@ -345,14 +345,18 @@ function Home() {
           </div>
           <div className="measure reveal">
             <h3>How We Measure Success</h3>
-            <p>
-              We track clear results under each pillar, measure the strength of our partnerships, define our
-              progress in raising awareness, and quantify improving systems that affect attainable homeownership.
-            </p>
-            <p>
-              Every program dollar is directed toward these pillars. This focused approach helps us stay
-              accountable to the families we serve, our partners, and the communities we work in.
-            </p>
+            <div className="measure-copy">
+              <p>We track clear results under each pillar.</p>
+              <p>
+                By measuring the strength of our partnerships, defining our progress in raising awareness, and
+                quantifying the systems that affect attainable homeownership, we are able to clearly define our
+                impact.
+              </p>
+              <p>
+                Every program dollar is directed toward our pillars. This focused approach helps us stay
+                accountable to the families we serve, our partners, and the communities we work in.
+              </p>
+            </div>
           </div>
         </div>
       </section>
