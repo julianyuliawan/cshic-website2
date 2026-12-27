@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/")({ component: Home });
 
-const CONTACT = "julianyuliawan@gmail.com";
+const CONTACT = "julian@cshic.org";
 
 function Mark({ dark = false }: { dark?: boolean }) {
   return (
